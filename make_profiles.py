@@ -1,3 +1,4 @@
+# for creating 100 fake people
 from faker import Faker
 import json 
 
