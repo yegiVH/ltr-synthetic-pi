@@ -1,5 +1,6 @@
 import ollama 
 import json 
+import re
 
 
 def make_prompt(record):
@@ -36,12 +37,55 @@ def make_prompt(record):
     return prompt
 
 
+
+def is_changed(text, value):
+    text_lower = text.lower()
+    values_lower = value.lower()
+    if values_lower in text_lower:
+        return True
+    
+    words = value.split()
+    for word in words:
+        word_clean = word.strip(".,()")
+        if len(word_clean) <= 3:
+            continue
+        if word_clean.lower() in text_lower:
+            return True
+    
+    return False
+
+
+
+def find_labels(text, values):
+    labels = []
+    problems = []
+    
+    for label, value in values.items():
+        safe = re.escape(value) # making a safe version of the value
+        matches = list(re.finditer(safe, text)) # all the matches of the value in the text
+        
+        if matches:
+            for m in matches:
+                labels.append([m.start(), m.end(), label])
+        else:
+            if is_changed(text, value):
+                type_v = "changed"
+            else:
+                type_v = "missing"
+                
+            problems.append({"label": label, "value":value, "type":type_v})
+            
+    labels.sort()
+    
+    return labels, problems
+    
+
+
 records = []
 with open("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl", encoding="utf-8") as f:
     for line in f:
         records.append(json.loads(line))
         
-    
 for record in records[3:6]:
     prompt = make_prompt(record)
     print("prompt:", prompt)
@@ -49,3 +93,18 @@ for record in records[3:6]:
     print("response:", response["response"])
     print("A words:", len(record["text"].split()), "B words:", len(response["response"].split()))
     print("----")
+    
+    
+test_text = "Hi, I'm Sara from gothenburg. Call me at 555.123.4567, not 555-123-4567.\n\nBest,\nSara"
+test_values = {
+    "NAME" : "Sara Javadi",
+    "CITY" : "Gothenburg",
+    "PHONE" : "555.123.4567",
+    "DATE" : "16 December",
+}
+
+labels, problems = find_labels(text=test_text, values=test_values)
+for start, end, label in labels:
+    print(label, repr(test_text[start: end]))
+    
+print(problems)
