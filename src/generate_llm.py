@@ -2,6 +2,10 @@ import ollama
 import json 
 import re
 
+# settings
+N = 20
+MODEL = "llama3.1:latest"
+TEMPERATURE = 0.7
 
 def make_prompt(record):
     n_words = len(record["text"].split()) # num of words in the record
@@ -86,25 +90,35 @@ with open("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl", encod
     for line in f:
         records.append(json.loads(line))
         
-for record in records[3:6]:
-    prompt = make_prompt(record)
-    print("prompt:", prompt)
-    response = ollama.generate(model="llama3.1:latest", prompt=prompt)
-    print("response:", response["response"])
-    print("A words:", len(record["text"].split()), "B words:", len(response["response"].split()))
-    print("----")
-    
-    
-test_text = "Hi, I'm Sara from gothenburg. Call me at 555.123.4567, not 555-123-4567.\n\nBest,\nSara"
-test_values = {
-    "NAME" : "Sara Javadi",
-    "CITY" : "Gothenburg",
-    "PHONE" : "555.123.4567",
-    "DATE" : "16 December",
-}
 
-labels, problems = find_labels(text=test_text, values=test_values)
-for start, end, label in labels:
-    print(label, repr(test_text[start: end]))
+
+records_B = []
+for i, record in enumerate(records[:N]):
+    prompt = make_prompt(record)
+    response = ollama.generate(model= MODEL, prompt=prompt, options={"temperature":TEMPERATURE, "seed":i + 1})
     
-print(problems)
+    text = response["response"].strip()
+    labels, problems = find_labels(text, record["values"])
+    
+    dic = {
+        "id" : f"B{i+1:03d}",
+        "method": "llm",
+        "type": record["type"],
+        "profile_id": record["profile_id"],
+        "a_id": record["id"],
+        "slots": record["slots"],
+        "values": record["values"],
+        "text": text,
+        "labels": labels,
+        "problems": problems,
+        "prompt": prompt,
+        "seed": i + 1,
+    }
+    records_B.append(dic)
+    print(f"id: {dic['id']}, num of problems: {len(problems)}")
+    
+    
+    
+with open("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_B.jsonl", "w", encoding="utf-8") as f:
+    for r in records_B:
+        f.write(json.dumps(r) + "\n")
