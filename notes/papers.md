@@ -60,3 +60,56 @@
 - **Methods:** I evaluate faithfulness and diversity; Method B uses conditional prompting with
   attribute values
 - **Discussion:** repetitive LLM output, hallucinated content, why LLMs shouldn't check themselves
+  
+
+  
+
+---
+# Yu et al. (2023) – Large Language Model as Attributed Training Data Generator: A Tale of Diversity and Bias
+
+## Main idea
+- Giving and LLm the same simple prompt every time -> repititive and biased texts
+- Varying **attributes** in the prompt like topic, length, style and location gives more diverse and more usefule data
+
+## Key terms
+- Attribute dimension: the type of thing you vary like length
+- Attribute value: one option like 30 words
+- SimpPrompt: simple prompt, only the topic class changes
+- AttrPrompt: the same prompt + attributes, with a random combination for each text
+- God: the real data
+
+## Method
+- Four topic calssification datasets
+- chossing attributes: chatgpt suggests them, humans select the good ones
+- Filtering(CAF) : remove values that fit several classes, to keep the labels clear
+- Generation: chatgpt writes the texts
+- Evaluation: 
+  - indirect: train a classifier (mainly BERT) on the generated data, test it on real texts
+  - direct: vocabulary size, similarity between texts, n-gram frequency, bias
+
+
+## Results
+- AttrPrompt beats SimPrompt by about 6-10 points
+- Diversity: better than SimPrompt, but less than the real data
+- Bias: about 68% of the SimPrompt news was set in North America, 0.69 in Africa
+- Varying the values across texts works better than using the same values every time
+- AttrPrompt mathces SimPrompt with only 5% of the cost
+- raising temperature barely helped SimPrompt
+
+## Limitations
+- mostly text classification
+- needds human effort to choose attributes
+- hallucination: the text can sound right but be wrong
+
+## to my project
+- my v5 prompt is close to SimPrompt: it gives no topic
+- my length rule works like an attribute
+- they measure diversity with vocabulary and n-grams
+  
+
+## Use in my paper
+- Introduction: simple prompts give reetitive and biased data
+- Methods: reason for controlling length in the prompt (and topic possibly)
+- Discussioin : a possible explanation for why my method B is repetitive
+
+---

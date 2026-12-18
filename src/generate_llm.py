@@ -3,7 +3,7 @@ import json
 import re
 
 # settings
-N = 20
+N = 20 # how many records to make
 MODEL = "llama3.1:latest"
 TEMPERATURE = 0.7
 
@@ -41,12 +41,11 @@ def make_prompt(record):
     return prompt
 
 
-
 def is_changed(text, value):
     text_lower = text.lower()
     values_lower = value.lower()
     if values_lower in text_lower:
-        return True
+        return True # so it has changed
     
     words = value.split()
     for word in words:
@@ -85,7 +84,7 @@ def find_labels(text, values):
     
 
 
-records = []
+records = [] # from method A
 with open("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl", encoding="utf-8") as f:
     for line in f:
         records.append(json.loads(line))
