@@ -113,3 +113,94 @@
 - Discussioin : a possible explanation for why my method B is repetitive
 
 ---
+# Pilán et al. (2022) - The Text Anonymization Benchmark (TAB): A Dedicated Corpus and Evaluation Framework for Text Anonymization
+
+## Main idea
+- There was no good benchmark for testing anonymization tools so they made TAB which has 1,268 English court cases with personal information marked by humans.
+- They also propose better evaluation metrics and test Presidio on the corpus
+
+## Key terms
+- direct identifier: identifies a person alone
+- quasi-identifier: identifies a person only in combination with others (city, employer, dates)
+
+
+## privacy vs. utility
+- anonymization is a trade-off: hide enough to protect the person, but keep the text useful
+- fixed categories can hide
+  - too little : unusual clues that are not on any list
+  - too much : harmless dates and places
+
+
+## Evaluation
+- Recall = privacy : how much personal information was found
+- Precision = utility : how much was masked without need
+- Recall matters more, so some researchers use F2 instead of F1
+- Report direct and quasi-identifiers separately: missing a name is worse than missing a date
+- Entity-level recall : an entity is protected only if all its mentions are masked
+- Several solutions can be correct, so they compare with several annotators
+
+## Results
+- Presidio missed all court case numbers
+- Turning on organizations raised recall a little but lowers precision a lot
+- a model fine-tuned on TAB did better
+
+## error types
+- Missed : not found at all
+- Under-masking : only part of it found
+- Spurious : something marked that should not be
+- Over-masking : more marked than needed
+
+## limitations
+- Human annotation is slow and partly subjective
+- does not cover all types of personal information
+
+## to my project
+- I test detection of 7 fixed categories, so it is de-identification, not anonymization
+- direct: NAME, EMAIL, PHONE, ADDRESS. 
+- quasi: CITY, ORGANIZATION, DATE
+
+## paper
+- Introduction: lack of annotated data for testing anonymization tools
+- Methods: precision, recall and F1 per category, direct vs. quasi
+- Results / error analysis : the four error types
+- Discussion : my texts have no indirect clues
+
+---
+# Volodina et al.(2025): Towards Shared Standards for Pseudonymization of Research Data  
+
+
+## Main idea
+- Researchers hide personal information in texts in different ways, so their results are hard to compare.
+- The authors suggest common standards for how to label, replace the text
+
+## key terms
+- PII: information that can identify a person, directly, indirectly or in combination
+- Pseudonymization: PII is replaced with substitutes, the person can only be identified again with extra information (a key) that is kept separately.
+- Anonymous data: there is no key, and re-identification is not possible
+
+
+## three steps
+1. Detect a personal information
+2. label it
+3. replace is with a pseudonym
+
+
+## what they suggest
+- a shared tagset
+  - many detailed or only one personal tag
+    - one tag : may make automatic detection easier
+    - many tags : help when choosing a good replacement
+- Test the effects on research: changing first name in learner essays showed no clear effect on assessment
+- Testing re-identification: can someone still find out who the person is?  
+- Customizable pseudonymization: different versions for different users
+
+
+## to my project
+- they are critical of synthetic data for testing, and I use it to test Presidio. My goal is to compare two ways of creating data, not to show how well Presidio works on real emails.
+
+## paper
+- Introduction: definitions, and why data that can be shared is needed
+- methods: I only test detection and labelling
+- Discussion: the limits of synthetic data, one tag vs. many tags
+
+---

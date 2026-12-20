@@ -1,0 +1,20 @@
+{"id": "B001", "method": "llm", "predictions": [[90, 108, "EMAIL_ADDRESS", 1.0], [25, 38, "LOCATION", 0.85], [90, 108, "ORGANIZATION", 0.85], [139, 155, "PERSON", 0.85]]}
+{"id": "B002", "method": "llm", "predictions": [[137, 163, "EMAIL_ADDRESS", 1.0], [24, 32, "ORGANIZATION", 0.85], [36, 53, "DATE_TIME", 0.85], [192, 205, "PERSON", 0.85]]}
+{"id": "B003", "method": "llm", "predictions": [[23, 37, "DATE_TIME", 0.85], [179, 195, "PERSON", 0.85], [61, 79, "PHONE_NUMBER", 0.4]]}
+{"id": "B004", "method": "llm", "predictions": [[109, 136, "EMAIL_ADDRESS", 1.0], [22, 33, "PERSON", 0.85], [37, 48, "PERSON", 0.85]]}
+{"id": "B005", "method": "llm", "predictions": [[71, 84, "ORGANIZATION", 0.85], [90, 106, "PERSON", 0.85], [168, 184, "PERSON", 0.85]]}
+{"id": "B006", "method": "llm", "predictions": [[88, 104, "LOCATION", 0.85], [108, 120, "DATE_TIME", 0.85], [159, 172, "PERSON", 0.85], [144, 156, "PHONE_NUMBER", 0.4]]}
+{"id": "B007", "method": "llm", "predictions": [[56, 73, "DATE_TIME", 0.85], [113, 124, "PERSON", 0.85], [98, 110, "PHONE_NUMBER", 0.75]]}
+{"id": "B008", "method": "llm", "predictions": [[30, 44, "LOCATION", 0.85], [46, 59, "PERSON", 0.85], [200, 212, "PERSON", 0.85]]}
+{"id": "B009", "method": "llm", "predictions": [[95, 114, "EMAIL_ADDRESS", 1.0], [25, 39, "ORGANIZATION", 0.85], [66, 79, "PERSON", 0.85], [95, 114, "ORGANIZATION", 0.85], [162, 175, "PERSON", 0.85]]}
+{"id": "B010", "method": "llm", "predictions": [[165, 185, "EMAIL_ADDRESS", 1.0], [72, 89, "DATE_TIME", 0.85], [165, 185, "ORGANIZATION", 0.85], [189, 202, "PERSON", 0.85], [104, 124, "PHONE_NUMBER", 0.75]]}
+{"id": "B011", "method": "llm", "predictions": [[18, 29, "ORGANIZATION", 0.85], [57, 67, "LOCATION", 0.85], [186, 199, "PERSON", 0.85]]}
+{"id": "B012", "method": "llm", "predictions": [[18, 36, "ORGANIZATION", 0.85], [198, 213, "PERSON", 0.85]]}
+{"id": "B013", "method": "llm", "predictions": [[64, 91, "EMAIL_ADDRESS", 1.0], [4, 19, "PERSON", 0.85], [25, 35, "ORGANIZATION", 0.85], [133, 148, "PERSON", 0.85]]}
+{"id": "B014", "method": "llm", "predictions": [[94, 111, "EMAIL_ADDRESS", 1.0], [49, 55, "PERSON", 0.85], [57, 64, "PERSON", 0.85], [69, 76, "PERSON", 0.85], [204, 215, "DATE_TIME", 0.85], [216, 220, "DATE_TIME", 0.85], [234, 248, "PERSON", 0.85]]}
+{"id": "B015", "method": "llm", "predictions": [[62, 76, "DATE_TIME", 0.85]]}
+{"id": "B016", "method": "llm", "predictions": [[138, 160, "EMAIL_ADDRESS", 1.0], [37, 54, "LOCATION", 0.85]]}
+{"id": "B017", "method": "llm", "predictions": [[43, 57, "ORGANIZATION", 0.85], [70, 92, "PERSON", 0.85], [200, 215, "PERSON", 0.85], [168, 186, "PHONE_NUMBER", 0.4]]}
+{"id": "B018", "method": "llm", "predictions": [[17, 32, "LOCATION", 0.85], [36, 50, "DATE_TIME", 0.85], [147, 168, "PHONE_NUMBER", 0.75]]}
+{"id": "B019", "method": "llm", "predictions": [[52, 67, "DATE_TIME", 0.85], [156, 169, "PERSON", 0.85]]}
+{"id": "B020", "method": "llm", "predictions": [[52, 65, "PERSON", 0.85], [67, 81, "PERSON", 0.85], [128, 139, "PERSON", 0.85]]}
