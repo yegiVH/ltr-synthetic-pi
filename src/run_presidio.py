@@ -42,5 +42,5 @@ provider = NlpEngineProvider(nlp_configuration=config)
 engine = provider.create_engine()
 analyzer = AnalyzerEngine(nlp_engine=engine, supported_languages=["en"])
 
-run_on_file("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_A_n20.jsonl")
-run_on_file("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_B.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_B_n20.jsonl")
+run_on_file("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_A_n100.jsonl")
+run_on_file("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_B.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_B_n100.jsonl")
