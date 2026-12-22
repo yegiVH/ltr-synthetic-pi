@@ -1,4 +1,4 @@
-# Long et al. (2024) – On LLMs-Driven Synthetic Data Generation, Curation, and Evaluation: A Survey
+# 1. Long et al. (2024) – On LLMs-Driven Synthetic Data Generation, Curation, and Evaluation: A Survey
 
 ## Main idea
 - A survey (no own experiments) that organizes the field into three stages:
@@ -65,7 +65,7 @@
   
 
 ---
-# Yu et al. (2023) – Large Language Model as Attributed Training Data Generator: A Tale of Diversity and Bias
+# 2. Yu et al. (2023) – Large Language Model as Attributed Training Data Generator: A Tale of Diversity and Bias
 
 ## Main idea
 - Giving and LLm the same simple prompt every time -> repititive and biased texts
@@ -113,7 +113,7 @@
 - Discussioin : a possible explanation for why my method B is repetitive
 
 ---
-# Pilán et al. (2022) - The Text Anonymization Benchmark (TAB): A Dedicated Corpus and Evaluation Framework for Text Anonymization
+# 3. Pilán et al. (2022) - The Text Anonymization Benchmark (TAB): A Dedicated Corpus and Evaluation Framework for Text Anonymization
 
 ## Main idea
 - There was no good benchmark for testing anonymization tools so they made TAB which has 1,268 English court cases with personal information marked by humans.
@@ -166,7 +166,7 @@
 - Discussion : my texts have no indirect clues
 
 ---
-# Volodina et al.(2025): Towards Shared Standards for Pseudonymization of Research Data  
+# 4. Volodina et al.(2025): Towards Shared Standards for Pseudonymization of Research Data  
 
 
 ## Main idea
@@ -204,3 +204,37 @@
 - Discussion: the limits of synthetic data, one tag vs. many tags
 
 ---
+
+# 5. Eder et al. (2019):De-identification of Emails
+
+## Main idea
+- the authors want to share real emails without showing private information
+- They replace the personal information with realistic fake values and test the result
+- Data: 1390 donated German emails
+
+## Key terms
+- surrogate: the fake value that replaces the real one
+
+## Method
+1. chose categories: persons, organizations, dates, cities, streets, emails, phone numbers, passwords, ...
+2. Three annotators marke them by hand
+3. Replaced them
+  - phone numbers and emails: random digits and letters
+  - names, cities, streets: from lists
+  - dates: moved by a random number of days
+  - the same person gets the same fake name in the whole text
+
+## Results 
+- Human rating (1-5): grammar  4.9, meaning 4.73
+- Most meaning problems came from organizations
+- a system trained on fake values works much worse on real emails
+- Organizations, cities and streets were difficult categories
+
+## my project
+- same text type as them (emails), and most of my 7 catogories are also in their list
+- CITY and ADDRESS were also difficult for Presidio in my first 20 texts
+
+## paper
+- Related work*: one of the closest studies, because it is about emails
+- methods: support for my categories and for rating by hand
+- Discussion: results on synthetic data may not be the same on real emails

@@ -3,7 +3,7 @@ import re
 import json
 
 # settings
-N = 20 # num of texts to make for now
+N = 100 # num of texts to make for now
 
 # templates
 TEMPLATES = [

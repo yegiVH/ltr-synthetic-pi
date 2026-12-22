@@ -3,7 +3,7 @@ import json
 import re
 
 # settings
-N = 20 # how many records to make
+N = 100 # how many records to make
 MODEL = "llama3.1:latest"
 TEMPERATURE = 0.7
 

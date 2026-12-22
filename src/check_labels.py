@@ -1,5 +1,6 @@
 import json
-
+import csv
+from collections import Counter
 
 def load_file(file_path):
     records = []
@@ -55,36 +56,26 @@ def overlap_check(records):
             
             
 
-records_A = load_file("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl")
+methods = [("A", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl"), ("B", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_B.jsonl")]
+
+with open("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/label_check.csv", "w", encoding="utf-8", newline="") as f:
+    writer = csv.writer(f)
+    writer.writerow(["Name", "Number of records", "position errors", "Corrects", "Missing", "Changed", "Overlap"])
+    for name, path in methods:
+        records  = load_file(path)
+        pos_error = pos_check(records)
+        correct, missing, changed = val_check(records)
+        ov_errors = overlap_check(records)
+        writer.writerow([name, len(records), pos_error, correct, missing, changed, ov_errors])
+        
+
+
 records_B = load_file("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_B.jsonl")
+counter = Counter()
 
-pos_errors_A = pos_check(records_A)
-pos_errors_B = pos_check(records_B)
-
-correct_A, missing_A, changed_A = val_check(records_A)
-correct_B, missing_B, changed_B = val_check(records_B)
-
-ov_check_A = overlap_check(records_A)
-ov_check_B = overlap_check(records_B)
-
-
-print("Position Errors:")
-print("A :", pos_errors_A)
-print("B :", pos_errors_B)
-
-print("Correct:")
-print("A :", correct_A)
-print("B :", correct_B)
-
-print("Missing:")
-print("A :", missing_A)
-print("B :", missing_B)
-
-
-print("changed:")
-print("A :", changed_A)
-print("B :", changed_B)
-
-print("Overlaps:")
-print("A :", ov_check_A)
-print("B :", ov_check_B)
+for record in records_B:
+    for problem in record["problems"]:
+        print(record["id"], problem["label"], problem["type"])
+        counter[problem["label"]] += 1
+        
+print(counter)
