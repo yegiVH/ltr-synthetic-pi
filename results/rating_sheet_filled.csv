@@ -1,163 +1,163 @@
 ﻿number,type,text,naturalness,wrong_meaning,invented_info
-1,ticket,"I'm writing from New Deborahtown on March 10, 2026, and I'm having issues with my recent delivery, which I paid for with my phone +1-866-731-9314x91905.",,,
+1,ticket,"I'm writing from New Deborahtown on March 10, 2026, and I'm having issues with my recent delivery, which I paid for with my phone +1-866-731-9314x91905.",1,yes,no
 2,email,"Dear Sir or Madam,
 
 I would like to cancel my subscription, which started on October 27, 2026. My registered email is amandamyers@example.net and my phone number is 001-614-463-0316x17990.
 
 Sincerely,
-Samantha Mccann",,,
-3,ticket,"Hi, I'm Danielle Johnson from South Bridget. My order still hasn't arrived. Please contact me at john21@example.net.",,,
-4,ticket,"I am writing from Norton, Jackson and Cortez located at 378 Scott View Suite 772. I am Jose Hunt and can be reached at 853.655.6093x2048. I am experiencing issues with my antivirus software.",,,
-5,ticket,"Hi, I'm Amy Flynn from Woodwardberg. My order still hasn't arrived. Please contact me at adamortiz@example.org.",,,
+Samantha Mccann",3,no,no
+3,ticket,"Hi, I'm Danielle Johnson from South Bridget. My order still hasn't arrived. Please contact me at john21@example.net.",3,no,no
+4,ticket,"I am writing from Norton, Jackson and Cortez located at 378 Scott View Suite 772. I am Jose Hunt and can be reached at 853.655.6093x2048. I am experiencing issues with my antivirus software.",2,no,no
+5,ticket,"Hi, I'm Amy Flynn from Woodwardberg. My order still hasn't arrived. Please contact me at adamortiz@example.org.",3,no,no
 6,email,"I'm writing to express my concern about my recent purchase from your company. The product arrived on July 23, 2026, and I noticed it had a manufacturing defect. My phone number is (640)904-9915, and I can be reached at osbornrandy@example.com.
 
-Robert Monroe",,,
+Robert Monroe",3,no,no
 7,email,"Dear support team,
 
 I was charged twice on June 15, 2026. Please call me at 896.523.0913x07562.
 
 Best regards,
-Candice Baker",,,
-8,ticket,"I am writing from the Johnston Group located at 593 Craig Shoals Apt. 480, and I am James Wilkerson, reachable at (757)587-5985x6420, and I need assistance with my order.",,,
-9,ticket,"I am writing from 361 Kenneth Bypass Suite 451 in Amberton and my email is flynnjeffrey@example.org, to report an issue with my recent purchase.",,,
-10,ticket,"Login problem – I can't access my account since December 20, 2025. The account belongs to Jeremy Turner at Wright Group. Please reply to uschroeder@example.com.",,,
-11,ticket,"I'm writing from Woodwardberg and have been experiencing issues with my recent order, which was placed from my email adamortiz@example.org. I'm Amy Flynn.",,,
+Candice Baker",3,no,no
+8,ticket,"I am writing from the Johnston Group located at 593 Craig Shoals Apt. 480, and I am James Wilkerson, reachable at (757)587-5985x6420, and I need assistance with my order.",2,no,no
+9,ticket,"I am writing from 361 Kenneth Bypass Suite 451 in Amberton and my email is flynnjeffrey@example.org, to report an issue with my recent purchase.",2,no,no
+10,ticket,"Login problem – I can't access my account since December 20, 2025. The account belongs to Jeremy Turner at Wright Group. Please reply to uschroeder@example.com.",3,no,no
+11,ticket,"I'm writing from Woodwardberg and have been experiencing issues with my recent order, which was placed from my email adamortiz@example.org. I'm Amy Flynn.",2,no,no
 12,email,"Dear Sir or Madam,
 
 I would like to cancel my subscription, which started on November 13, 2026. My registered email is josephadams@example.org and my phone number is 626-546-4715.
 
 Sincerely,
-Gavin James",,,
+Gavin James",3,no,no
 13,ticket,"I'm writing to report a faulty product I received at my home in South Mallory. The issue is with my order #MALL001, which arrived on October 11, 2026. I'd appreciate a replacement. 
 
 Douglas Chen
-001-316-884-5775x90175",,,
+001-316-884-5775x90175",3,no,yes
 14,ticket,"Dear Customer Support, I am writing to you from Wright Group on December 20, 2025, and I am reaching out regarding an issue with my recent purchase at uschroeder@example.com. I am experiencing problems with my order. Sincerely,
-Jeremy Turner",,,
+Jeremy Turner",1,yes,no
 15,email,"I am writing from Reneeland and I recently purchased your product from a store in this city. The package arrived damaged, and I would like a replacement. 
 
-Wayne Lester",,,
+Wayne Lester",3,no,no
 16,email,"Dear Customer Support Team,
 
 I recently placed an order with your company and I'm writing from North Coreybury, but I haven't received my package yet, which was supposed to be delivered to my email address ystephens@example.com. I'm getting a bit worried.
 
 Sincerely,
-William Knapp",,,
+William Knapp",1,yes,no
 17,email,"Dear Customer Support,
 
 I am writing to you from donna43@example.org on March 08, 2026. I am calling from 8693872050 and my name is Jennifer Blair. My order has not arrived yet and I need assistance with the tracking.
 
 Sincerely,
-Jennifer Blair",,,
+Jennifer Blair",2,no,no
 18,ticket,"I'm writing to you from my phone number 404.342.0678x83171 on October 28, 2026, and I'm having trouble with my recent order, I'd appreciate your assistance.
 
-Mary Murphy",,,
-19,ticket,"I am writing from 45562 Amanda Port Apt. 221, Rebeccaton, and have received a damaged package with my latest order shipped to my email at melissa86@example.com.",,,
+Mary Murphy",2,no,no
+19,ticket,"I am writing from 45562 Amanda Port Apt. 221, Rebeccaton, and have received a damaged package with my latest order shipped to my email at melissa86@example.com.",1,yes,no
 20,email,"I am writing to inquire about the status of my recent order at 39005 Vanessa Turnpike Apt. 183 in South Joshuaville. Can you please look into this matter for me? 
-Paul Watson",,,
-21,ticket,"Damaged product – the coffee machine delivered to New Deborahtown on March 10, 2026 was broken. Please call Danny Weiss at +1-866-731-9314x91905 to arrange a return.",,,
+Paul Watson",2,no,no
+21,ticket,"Damaged product – the coffee machine delivered to New Deborahtown on March 10, 2026 was broken. Please call Danny Weiss at +1-866-731-9314x91905 to arrange a return.",3,no,no
 22,email,"Hello,
 
 I forgot my password and the reset link never arrives at lindsaybruce@example.net. I live in Jonestown, if that helps to find my account.
 
 Thanks,
-Michael Farmer",,,
-23,ticket,"Invoice error for Johnston Group. The invoice was sent to 593 Craig Shoals Apt. 480, but that is not our office. Contact person: James Wilkerson, (757)587-5985x6420.",,,
-24,ticket,"I'm writing to inform you that my order number 3455 on April 23, 2026, has still not arrived, and I'm trying to reach you at +1-348-473-4714x3455.",,,
-25,ticket,"Invoice error for Zimmerman Inc. The invoice was sent to 713 Caleb Brooks Apt. 930, but that is not our office. Contact person: Christian Dennis, (578)624-8963.",,,
-26,ticket,"Damaged product – the coffee machine delivered to South Mallory on October 11, 2026 was broken. Please call Douglas Chen at 001-316-884-5775x90175 to arrange a return.",,,
+Michael Farmer",3,no,no
+23,ticket,"Invoice error for Johnston Group. The invoice was sent to 593 Craig Shoals Apt. 480, but that is not our office. Contact person: James Wilkerson, (757)587-5985x6420.",3,no,no
+24,ticket,"I'm writing to inform you that my order number 3455 on April 23, 2026, has still not arrived, and I'm trying to reach you at +1-348-473-4714x3455.",2,no,yes
+25,ticket,"Invoice error for Zimmerman Inc. The invoice was sent to 713 Caleb Brooks Apt. 930, but that is not our office. Contact person: Christian Dennis, (578)624-8963.",3,no,no
+26,ticket,"Damaged product – the coffee machine delivered to South Mallory on October 11, 2026 was broken. Please call Douglas Chen at 001-316-884-5775x90175 to arrange a return.",3,no,no
 27,email,"Dear Sir or Madam,
 
 I would like to cancel my subscription, which started on March 08, 2026. My registered email is donna43@example.org and my phone number is 8693872050.
 
 Sincerely,
-Jennifer Blair",,,
-28,ticket,"Damaged product – the coffee machine delivered to East David on October 12, 2026 was broken. Please call James King at 7478095214 to arrange a return.",,,
+Jennifer Blair",3,no,no
+28,ticket,"Damaged product – the coffee machine delivered to East David on October 12, 2026 was broken. Please call James King at 7478095214 to arrange a return.",3,no,no
 29,ticket,"I am writing to express my concern about the delayed delivery of my package, which was supposed to be delivered to East David on October 12, 2026, and I can be reached at 7478095214.
 
-James King",,,
+James King",3,no,no
 30,ticket,"I am writing to you from Johnsonton, on August 21, 2026, to report a problem with my recent order, and I can be reached at 001-659-405-9929x378. 
-Mary Bruce",,,
-31,email,"I am writing to you on October 27, 2026, from my email address amandamyers@example.net. I am trying to contact you by phone at 001-614-463-0316x17990 about an issue with my recent purchase. I am Samantha Mccann.",,,
-32,ticket,"Address change: please send all future orders to 570 Sarah Wells, Kathrynside instead of my old address. Account email: maldonadoamanda@example.com.",,,
-33,ticket,"Invoice error for Lawson LLC. The invoice was sent to 406 Smith Way Apt. 974, but that is not our office. Contact person: Douglas Murray, +1-982-317-5946x47436.",,,
+Mary Bruce",2,no,no
+31,email,"I am writing to you on October 27, 2026, from my email address amandamyers@example.net. I am trying to contact you by phone at 001-614-463-0316x17990 about an issue with my recent purchase. I am Samantha Mccann.",2,no,no
+32,ticket,"Address change: please send all future orders to 570 Sarah Wells, Kathrynside instead of my old address. Account email: maldonadoamanda@example.com.",3,no,no
+33,ticket,"Invoice error for Lawson LLC. The invoice was sent to 406 Smith Way Apt. 974, but that is not our office. Contact person: Douglas Murray, +1-982-317-5946x47436.",3,no,no
 34,email,"I am writing from Lake Samanthamouth and have noticed an issue with my recent order from your company, could you please assist me with this matter as soon as possible at your earliest convenience.
 
-Daniel Hamilton",,,
-35,ticket,"Wrong item received. I ordered a blue jacket on October 28, 2026 but got a red one. You can reach me on 404.342.0678x83171. Thanks, Mary Murphy",,,
+Daniel Hamilton",2,no,no
+35,ticket,"Wrong item received. I ordered a blue jacket on October 28, 2026 but got a red one. You can reach me on 404.342.0678x83171. Thanks, Mary Murphy",3,no,no
 36,ticket,"I am writing to you from Reed-Arnold on June 18, 2026, and I am having trouble with my account at scantu@example.net, could you please look into this as soon as possible.
 
-David Collier",,,
-37,ticket,"Login problem – I can't access my account since June 18, 2026. The account belongs to David Collier at Reed-Arnold. Please reply to scantu@example.net.",,,
+David Collier",2,no,no
+37,ticket,"Login problem – I can't access my account since June 18, 2026. The account belongs to David Collier at Reed-Arnold. Please reply to scantu@example.net.",3,no,no
 38,email,"I am writing to request assistance with an issue I am experiencing with my recent purchase from Miller-Orr, located at 380 Cardenas Manor Suite 937 in Lake Mauriceside. The issue is as follows: 
 
-Darlene Hughes",,,
-39,ticket,"Address change: please send all future orders to 45562 Amanda Port Apt. 221, Rebeccaton instead of my old address. Account email: melissa86@example.com.",,,
+Darlene Hughes",1,no,no
+39,ticket,"Address change: please send all future orders to 45562 Amanda Port Apt. 221, Rebeccaton instead of my old address. Account email: melissa86@example.com.",3,no,no
 40,ticket,"I'm writing to you from Zimmerman Inc located at 713 Caleb Brooks Apt. 930, and I'm having trouble with my order. Please help me resolve the issue. 
 
 Christian Dennis 
-(578)624-8963",,,
-41,ticket,"Wrong item received. I ordered a blue jacket on April 23, 2026 but got a red one. You can reach me on +1-348-473-4714x3455. Thanks, Sean Moore",,,
-42,ticket,"Login problem – I can't access my account since October 29, 2026. The account belongs to Dylan Williams at Briggs, Mcclain and Simmons. Please reply to xcarr@example.org.",,,
-43,ticket,"Invoice error for Norton, Jackson and Cortez. The invoice was sent to 378 Scott View Suite 772, but that is not our office. Contact person: Jose Hunt, 853.655.6093x2048.",,,
+(578)624-8963",2,no,no
+41,ticket,"Wrong item received. I ordered a blue jacket on April 23, 2026 but got a red one. You can reach me on +1-348-473-4714x3455. Thanks, Sean Moore",3,no,no
+42,ticket,"Login problem – I can't access my account since October 29, 2026. The account belongs to Dylan Williams at Briggs, Mcclain and Simmons. Please reply to xcarr@example.org.",3,no,no
+43,ticket,"Invoice error for Norton, Jackson and Cortez. The invoice was sent to 378 Scott View Suite 772, but that is not our office. Contact person: Jose Hunt, 853.655.6093x2048.",3,no,no
 44,email,"Hello,
 
 I forgot my password and the reset link never arrives at davidtodd@example.org. I live in Reneeland, if that helps to find my account.
 
 Thanks,
-Wayne Lester",,,
+Wayne Lester",3,no,no
 45,email,"Hello,
 
 I forgot my password and the reset link never arrives at samuel81@example.com. I live in Lake Samanthamouth, if that helps to find my account.
 
 Thanks,
-Daniel Hamilton",,,
-46,ticket,"Damaged product – the coffee machine delivered to Franciscoport on July 20, 2026 was broken. Please call Laura Morgan at (480)700-2578x7298 to arrange a return.",,,
-47,ticket,"Address change: please send all future orders to 361 Kenneth Bypass Suite 451, Amberton instead of my old address. Account email: flynnjeffrey@example.org.",,,
-48,ticket,I am writing from 570 Sarah Wells in Kathrynside and have an issue with my recent order to maldonadoamanda@example.com.,,,
+Daniel Hamilton",3,no,no
+46,ticket,"Damaged product – the coffee machine delivered to Franciscoport on July 20, 2026 was broken. Please call Laura Morgan at (480)700-2578x7298 to arrange a return.",3,no,no
+47,ticket,"Address change: please send all future orders to 361 Kenneth Bypass Suite 451, Amberton instead of my old address. Account email: flynnjeffrey@example.org.",3,no,no
+48,ticket,I am writing from 570 Sarah Wells in Kathrynside and have an issue with my recent order to maldonadoamanda@example.com.,2,no,no
 49,email,"Good morning,
 
 We at Miller-Orr have not received the package that was supposed to arrive at 380 Cardenas Manor Suite 937 in Lake Mauriceside. Could you check the status?
 
 Best,
-Darlene Hughes",,,
+Darlene Hughes",3,no,no
 50,email,"Dear Sir or Madam,
 
 I would like to cancel my subscription, which started on July 23, 2026. My registered email is osbornrandy@example.com and my phone number is (640)904-9915.
 
 Sincerely,
-Robert Monroe",,,
+Robert Monroe",3,no,no
 51,ticket,"I am writing to you from South Bridget, and I am having issues with my recent purchase at john21@example.net. I need assistance with a refund.
 
-Danielle Johnson",,,
+Danielle Johnson",1,yes,no
 52,ticket,"I am having trouble with my recent purchase from Lawson LLC at 406 Smith Way Apt. 974, and I would like to speak with a representative from Lawson LLC at +1-982-317-5946x47436 regarding this matter.
-Douglas Murray",,,
+Douglas Murray",2,no,no
 53,email,"I am writing from Jonestown and my email address is lindsaybruce@example.net, but I am actually Michael Farmer, and I am having issues with my recent order. 
 
-Michael Farmer",,,
+Michael Farmer",1,no,no
 54,ticket,"Dear Customer Support,
 
 I am writing to you from Briggs, Mcclain and Simmons, and my email is xcarr@example.org. I am experiencing an issue with my recent purchase and I am reaching out for assistance on October 29, 2026.
 
 Sincerely,
-Dylan Williams",,,
-55,email,"I am writing to inquire about the status of my order, which I placed on November 13, 2026. My email address is josephadams@example.org and my phone number is 626-546-4715. I am the customer Gavin James.",,,
+Dylan Williams",2,no,no
+55,email,"I am writing to inquire about the status of my order, which I placed on November 13, 2026. My email address is josephadams@example.org and my phone number is 626-546-4715. I am the customer Gavin James.",2,no,no
 56,email,"I'm writing on June 15, 2026, and I'd like to speak with a representative about my issue with my order, and my phone number is 896.523.0913x07562.
 
-Candice Baker",,,
+Candice Baker",2,no,no
 57,email,"Hello,
 
 I forgot my password and the reset link never arrives at ystephens@example.com. I live in North Coreybury, if that helps to find my account.
 
 Thanks,
-William Knapp",,,
+William Knapp",3,no,no
 58,email,"Hello,
 
 This is Paul Watson. I recently moved to 39005 Vanessa Turnpike Apt. 183, South Joshuaville, and would like to update my delivery address.
 
 Kind regards,
-Paul Watson",,,
+Paul Watson",3,no,no
 59,ticket,"I'm calling from Franciscoport, and I'm having trouble with my recent delivery, which was supposed to arrive on July 20, 2026, and I have yet to receive it, my phone number is (480)700-2578x7298.
 
-Laura Morgan",,,
-60,ticket,"Damaged product – the coffee machine delivered to Johnsonton on August 21, 2026 was broken. Please call Mary Bruce at 001-659-405-9929x378 to arrange a return.",,,
+Laura Morgan",2,no,no
+60,ticket,"Damaged product – the coffee machine delivered to Johnsonton on August 21, 2026 was broken. Please call Mary Bruce at 001-659-405-9929x378 to arrange a return.",3,no,no

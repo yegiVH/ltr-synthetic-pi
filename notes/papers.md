@@ -238,3 +238,50 @@
 - Related work*: one of the closest studies, because it is about emails
 - methods: support for my categories and for rating by hand
 - Discussion: results on synthetic data may not be the same on real emails
+
+
+---
+# Li et al. (2016) : A Diversity-Promoting Objective Function for Neural Conversation Models
+
+## Main idea  
+Chat models often give the same safe answers, such as "I don't know". They choose the most likely answer, and general answers fit almost every question. The authors use Maximum Mutual Information (MMI), so that the answer also has to fit the specific question.
+
+## How they measure variety
+- distinct-1 = number of different words / total number of generated words
+- distinct-2 = number of different word pairs / total number of generated words
+- They divide the total so that long sentences are not favoured.  
+- They also use BLEU (similarity to human answer) and human judges.  
+
+## results
+- Twitter data: MMI-bidi is more varied than the baseline and has higher BLUE score  
+- SMT is more varied than MMI-bidi, but has the lowest BLEU, and human judges preferred MMI-bidi. More variety does not always mean better text.  
+- Human rating: 5 judges compared pairs of answers. 7 judges scored single MMI-bidi answers from 1 to 5.  
+
+## my project
+- I use distinct-1 and distinct-2 to compare the variety of methods A and B.
+- I look at variety together with naturalness and label quality.
+
+---
+# Zhu et al. (2018): Texygen: A Benchmarking Platform for Text Generation Models
+
+## Main idea  
+Texygen is an open platform with text generation models and evaluation measures. The aim is to make comparisons  fairer and easier to reproduce.  
+
+
+## Problems they describe  
+- no single measure is enough, so several are needed.  
+- Code is not always shared, so results are hard to reproduce.
+- There is a trade-off between the quality and the variety of the texts.  
+
+## Self-BLEU  
+- Each generated text is compared with all the other generated texts, and the average BLEU score is calculated.  
+- Higher Self-BLEU means less variety
+- Mode collapse : the model produces almost the same text again and again.  
+
+## Results
+- LeakGAN has the highest BLEU-2 to BLEU-4 on the training data, but also the highest Self-BLEU, so its text are less varied. 
+
+
+## my project
+- I am going to use distinct-n for variety. Self-BLEU is another option and I will think about using it.
+
