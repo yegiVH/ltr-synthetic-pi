@@ -285,3 +285,4 @@ Texygen is an open platform with text generation models and evaluation measures.
 ## my project
 - I am going to use distinct-n for variety. Self-BLEU is another option and I will think about using it.
 
+---

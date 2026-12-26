@@ -5,7 +5,6 @@ with open("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/rating_sheet_filled
     rows = list(csv.DictReader(f))
     
     
-
 types = []
 naturalness = []
 wrong_meanings = []

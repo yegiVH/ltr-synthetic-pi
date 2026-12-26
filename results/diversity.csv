@@ -1,0 +1,14 @@
+﻿Measure,A,B
+Words per text (mean),24.7,30.55
+Max length of text,32,45
+Min length of text,16,15
+Sentence per text (mean),2.83,2.27
+Max number of sentence per text,4,5
+Min number of sentence per text,2,1
+Words per sentence,8.72791519434629,13.458149779735683
+distinct 1 (2000),0.264,0.252
+distinct 2 (2000),0.425,0.493
+distinct 1 masked (1500),0.088,0.12
+distinct 2 masked (1500),0.147,0.347
+distinct 1 (1500),0.293,0.277
+distinct 2 (1500),0.456,0.526
