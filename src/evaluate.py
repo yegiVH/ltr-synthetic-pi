@@ -1,5 +1,6 @@
 import json
 from collections import Counter
+import csv
 
 TO_PRESIDIO = { # key is my label and value is presidio
     "NAME" : "PERSON",
@@ -111,8 +112,29 @@ def recall_per_label(all_correct, all_missed):
         
     return results
 
-all_correct_a, all_missed_a, all_extra_a = score_files("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A_n20.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_A_n20.jsonl")
-all_correct_b, all_missed_b, all_extra_b = score_files("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_B_n20.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_B_n20.jsonl")
+
+def make_rows(method, all_correct, all_missed, all_extra):
+    rows = []
+
+    # one row per Presidio type
+    for pi_type, scores in scores_per_type(all_correct, all_missed, all_extra).items():
+        precision, recall, f1 = scores
+        rows.append([method, pi_type, round(precision, 3), round(recall, 3), round(f1, 3)])
+
+    # all categories together
+    precision, recall, f1 = get_scores(len(all_correct), len(all_missed), len(all_extra))
+    rows.append([method, "OVERALL", round(precision, 3), round(recall, 3), round(f1, 3)])
+
+    # CITY and ADDRESS: only recall
+    label_recall = recall_per_label(all_correct, all_missed)
+    for label in ["CITY", "ADDRESS"]:
+        rows.append([method, label, "", round(label_recall[label], 3), ""])
+
+    return rows
+
+
+all_correct_a, all_missed_a, all_extra_a = score_files("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_A.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_A_n100.jsonl")
+all_correct_b, all_missed_b, all_extra_b = score_files("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/method_B.jsonl", "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_B_n100.jsonl")
 
 
 all_extra_a_types = [extra[2] for extra in all_extra_a]
@@ -161,6 +183,11 @@ for label, score in recall_per_label_b.items():
     print(label, score)
 
 
-
+output_path = "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_scores.csv"
+with open(output_path, "w", encoding="utf-8", newline="") as f:
+    writer = csv.writer(f)
+    writer.writerow(["method", "category", "precision", "recall", "f1"])
+    writer.writerows(make_rows("A", all_correct_a, all_missed_a, all_extra_a))
+    writer.writerows(make_rows("B", all_correct_b, all_missed_b, all_extra_b))
 
 
