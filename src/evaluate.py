@@ -1,3 +1,4 @@
+# tells how many mistakes Presidio made
 import json
 from collections import Counter
 import csv
@@ -17,13 +18,13 @@ def load_file(file_path):
     with open(file_path, encoding="utf-8") as f:
         for line in f:
             records.append(json.loads(line))
-            
+          
     return records
 
 def compare(labels, predictions):
-    correct = []
-    missed = []
-    extra = []
+    correct = [] # same start, end and type
+    missed = [] # my labels which had no exact match from Presidio
+    extra = [] # Presidio's predictions but no exact match in my labels
     remaining = []
     
     for start, end, pred_type, score in predictions:
@@ -40,8 +41,7 @@ def compare(labels, predictions):
     extra = remaining
     return correct, missed, extra
   
-    
-def score_files(text_path, presidio_path):
+def score_files(text_path, presidio_path): # I used compare function in here for each record and then added the results into three big lists
     all_correct = []
     all_missed = [] 
     all_extra = [] 
@@ -63,8 +63,7 @@ def score_files(text_path, presidio_path):
     
     return all_correct, all_missed, all_extra
 
-
-def get_scores(correct, missed, extra):
+def get_scores(correct, missed, extra): # to calculate precision, recall and f1
     
     if (correct + extra) > 0:
         precision = correct / (correct + extra)
@@ -83,7 +82,7 @@ def get_scores(correct, missed, extra):
     
     return precision, recall, f1
 
-def scores_per_type(all_correct, all_missed, all_extra):
+def scores_per_type(all_correct, all_missed, all_extra): # same calculation for each type
     correct_types = [TO_PRESIDIO[corr] for corr in all_correct]
     missed_types = [TO_PRESIDIO[miss] for miss in all_missed]
     extra_types = [extra[2] for extra in all_extra]
@@ -93,12 +92,12 @@ def scores_per_type(all_correct, all_missed, all_extra):
     counter_ex = Counter(extra_types)
     
     results = {}
-    for pi_type in sorted(set(TO_PRESIDIO.values())):
+    for pi_type in sorted(set(TO_PRESIDIO.values())): # for each type in presidio's prediction, we calcualte precision, recall and f1
         results[pi_type] = get_scores(counter_cor[pi_type], counter_mis[pi_type], counter_ex[pi_type])
         
     return results
 
-def recall_per_label(all_correct, all_missed):
+def recall_per_label(all_correct, all_missed):# for each of my labels, cuz presidio puts CITY and ADDRESS together in LOCATION, I wanted to separate them
     counter_cor = Counter(all_correct)
     counter_mis = Counter(all_missed)
     
@@ -111,7 +110,6 @@ def recall_per_label(all_correct, all_missed):
         results[label] = recall
         
     return results
-
 
 def make_rows(method, all_correct, all_missed, all_extra):
     rows = []
@@ -183,6 +181,7 @@ for label, score in recall_per_label_b.items():
     print(label, score)
 
 
+# saving it in csv file
 output_path = "/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/results/presidio_scores.csv"
 with open(output_path, "w", encoding="utf-8", newline="") as f:
     writer = csv.writer(f)
