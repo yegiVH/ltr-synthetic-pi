@@ -1,4 +1,8 @@
-# for creating 100 fake people
+# This script makes 100 fake customers
+# Input: -
+# Output: data/profiles.jsonl (one person per line)
+# both methods use these same people
+
 from faker import Faker
 import json 
 

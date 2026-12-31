@@ -1,3 +1,7 @@
+# This script makes Method A 
+# Input: 100 people and 12 templates
+# Output: 100 finished texts with labels in method_A.jsonl
+
 # imports
 import re
 import json
@@ -78,7 +82,7 @@ with open("/home/gusvahaye@GU.GU.SE/ltr-synthetic-pi/data/profiles.jsonl", encod
     for line in f:
         profiles.append(json.loads(line))
  
-# profiles go in, each person is matched with a template, fill builds the text and records exact positions, and 20 labeled texts come out         
+# profiles go in, each person is matched with a template, fill builds the text and records exact positions, and 100 labeled texts come out         
 records = []
 for i, profile in enumerate(profiles[:N]):
     t_id = i % len(TEMPLATES)

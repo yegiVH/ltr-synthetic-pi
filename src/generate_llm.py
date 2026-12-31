@@ -1,3 +1,7 @@
+# Script makes the Method B
+# Input: the 100 records from method A
+# Output: 100 texts by the LLM
+
 import ollama 
 import json 
 import re
